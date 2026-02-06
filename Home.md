@@ -17,24 +17,24 @@ The eBay PHP/Laravel SDK is a comprehensive, modern library for integrating with
 ## Quick Navigation
 
 ### New Users
-- [Installation and Setup](02-Installation-and-Setup.md)
-- [Getting API Credentials](03-API-Credentials-Setup.md)
-- [Quick Start Guide](04-Quick-Start-Guide.md)
+- [Installation and Setup](Installation-and-Setup.md)
+- [Getting API Credentials](API-Credentials-Setup.md)
+- [Quick Start Guide](Quick-Start-Guide.md)
 
 ### Core Concepts
-- [OAuth 2.0 Authentication](05-OAuth-2.0-Authentication.md)
-- [Trading API Overview](07-Trading-API-Overview.md)
-- [Commerce API Overview](08-Commerce-API-Overview.md)
+- [OAuth 2.0 Authentication](OAuth-2.0-Authentication.md)
+- [Trading API Overview](Trading-API-Overview.md)
+- [Commerce API Overview](Commerce-API-Overview.md)
 
 ### Operations
-- [Order Management](10-Order-Management.md)
-- [Item Listings](11-Item-Listings-Management.md)
-- [Inventory Management](15-Commerce-Inventory-API.md)
+- [Order Management](Order-Management.md)
+- [Item Listings](Item-Listings-Management.md)
+- [Inventory Management](Commerce-Inventory-API.md)
 
 ### Advanced Topics
-- [Multi-Marketplace Strategy](18-Multi-Marketplace-Strategy.md)
-- [Batch Operations](21-Batch-Operations.md)
-- [Performance Optimization](24-Performance-Best-Practices.md)
+- [Multi-Marketplace Strategy](Multi-Marketplace-Strategy.md)
+- [Batch Operations](Batch-Operations.md)
+- [Performance Optimization](Performance-Best-Practices.md)
 
 ### Laravel Integration
 - [Laravel Integration Setup](26-Laravel-Integration-Setup.md)
