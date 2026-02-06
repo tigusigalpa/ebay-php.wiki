@@ -388,9 +388,9 @@ Congratulations! You've successfully:
 
 Continue your journey:
 
-1. [Learn OAuth 2.0 Authentication](05-OAuth-2.0-Authentication.md)
-2. [Explore Trading API operations](07-Trading-API-Overview.md)
-3. [Discover Commerce API features](08-Commerce-API-Overview.md)
+1. [Learn OAuth 2.0 Authentication](OAuth-2.0-Authentication)
+2. [Explore Trading API operations](Trading-API-(XML)-Overview)
+3. [Discover Commerce API features](Commerce-API-(REST)-Overview)
 4. [Build real-world applications](30-E-commerce-Platform-Integration.md)
 
 ## Troubleshooting
