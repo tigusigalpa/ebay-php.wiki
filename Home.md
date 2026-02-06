@@ -18,7 +18,7 @@ The eBay PHP/Laravel SDK is a comprehensive, modern library for integrating with
 
 ### New Users
 - [Installation and Setup](Installation-and-Setup)
-- [Getting API Credentials](API-Credentials-Setup)
+- [Getting API Credentials](Getting-eBay-API-Credentials)
 - [Quick Start Guide](Quick-Start-Guide)
 
 ### Core Concepts
