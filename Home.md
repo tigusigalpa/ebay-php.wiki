@@ -38,7 +38,7 @@ The eBay PHP/Laravel SDK is a comprehensive, modern library for integrating with
 
 ### Laravel Integration
 - [Laravel Integration Setup](Laravel-Integration-Setup)
-- [Custom Artisan Commands](27-Custom-Artisan-Commands.md)
+- [Custom Artisan Commands](Custom-Artisan-Commands)
 
 ### Support
 - [Frequently Asked Questions](35-FAQ.md)
