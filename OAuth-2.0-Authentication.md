@@ -532,9 +532,9 @@ public function testApi()
 
 After implementing OAuth 2.0:
 
-1. [Explore Trading API operations](07-Trading-API-Overview.md)
-2. [Learn about Commerce API features](08-Commerce-API-Overview.md)
-3. [Implement token management best practices](06-Access-Token-Management.md)
+1. [Explore Trading API operations](Trading-API-(XML)-Overview)
+2. [Learn about Commerce API features](Commerce-API-(REST)-Overview)
+3. [Implement token management best practices](Access-Token-Management)
 4. [Build real-world applications](30-E-commerce-Platform-Integration.md)
 
 ## Additional Resources
