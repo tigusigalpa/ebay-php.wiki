@@ -48,9 +48,9 @@ The eBay PHP/Laravel SDK is a comprehensive, modern library for integrating with
 ## Getting Started
 
 1. **Install the package**: `composer require tigusigalpa/ebay-php`
-2. **Get API credentials**: [Register on eBay Developers Program](03-API-Credentials-Setup.md)
-3. **Configure authentication**: [OAuth 2.0 Setup](05-OAuth-2.0-Authentication.md)
-4. **Make your first API call**: [Quick Start Guide](04-Quick-Start-Guide.md)
+2. **Get API credentials**: [Register on eBay Developers Program](Getting-eBay-API-Credentials)
+3. **Configure authentication**: [OAuth 2.0 Setup](OAuth-2.0-Authentication)
+4. **Make your first API call**: [Quick Start Guide](Quick-Start-Guide)
 
 ## Contributing
 
