@@ -1,5 +1,3 @@
-# Installation and Setup
-
 ## System Requirements
 
 - **PHP**: 8.1 or higher
