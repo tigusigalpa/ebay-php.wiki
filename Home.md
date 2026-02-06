@@ -17,27 +17,27 @@ The eBay PHP/Laravel SDK is a comprehensive, modern library for integrating with
 ## Quick Navigation
 
 ### New Users
-- [Installation and Setup](Installation-and-Setup.md)
-- [Getting API Credentials](API-Credentials-Setup.md)
-- [Quick Start Guide](Quick-Start-Guide.md)
+- [Installation and Setup](Installation-and-Setup)
+- [Getting API Credentials](API-Credentials-Setup)
+- [Quick Start Guide](Quick-Start-Guide)
 
 ### Core Concepts
-- [OAuth 2.0 Authentication](OAuth-2.0-Authentication.md)
-- [Trading API Overview](Trading-API-Overview.md)
-- [Commerce API Overview](Commerce-API-Overview.md)
+- [OAuth 2.0 Authentication](OAuth-2.0-Authentication)
+- [Trading API Overview](Trading-API-Overview)
+- [Commerce API Overview](Commerce-API-Overview)
 
 ### Operations
-- [Order Management](Order-Management.md)
-- [Item Listings](Item-Listings-Management.md)
-- [Inventory Management](Commerce-Inventory-API.md)
+- [Order Management](Order-Management)
+- [Item Listings](Item-Listings-Management)
+- [Inventory Management](Commerce-Inventory-API)
 
 ### Advanced Topics
-- [Multi-Marketplace Strategy](Multi-Marketplace-Strategy.md)
-- [Batch Operations](Batch-Operations.md)
-- [Performance Optimization](Performance-Best-Practices.md)
+- [Multi-Marketplace Strategy](Multi-Marketplace-Strategy)
+- [Batch Operations](Batch-Operations)
+- [Performance Optimization](Performance-Best-Practices)
 
 ### Laravel Integration
-- [Laravel Integration Setup](26-Laravel-Integration-Setup.md)
+- [Laravel Integration Setup](Laravel-Integration-Setup)
 - [Custom Artisan Commands](27-Custom-Artisan-Commands.md)
 
 ### Support
