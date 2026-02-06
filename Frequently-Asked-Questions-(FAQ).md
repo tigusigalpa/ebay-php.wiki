@@ -43,7 +43,7 @@ Always check the [CHANGELOG](https://github.com/tigusigalpa/ebay-php/blob/main/C
 3. Get your App ID, Cert ID, Dev ID, and RuName
 4. Configure them in your `.env` file or configuration
 
-See [API Credentials Setup](03-API-Credentials-Setup.md) for detailed instructions.
+See [API Credentials Setup](Getting-eBay-API-Credentials) for detailed instructions.
 
 ### Q: What's the difference between sandbox and production?
 **A:** 
@@ -61,7 +61,7 @@ Always test in sandbox first!
 5. Use access token for API calls
 6. Refresh token when expired (automatic in SDK)
 
-See [OAuth 2.0 Authentication](05-OAuth-2.0-Authentication.md) for complete implementation.
+See [OAuth 2.0 Authentication](OAuth-2.0-Authentication) for complete implementation.
 
 ### Q: My access token expired. What do I do?
 **A:** The SDK automatically refreshes tokens when they expire. Just ensure:
@@ -88,7 +88,7 @@ If refresh fails, the user must re-authenticate.
 - Catalog operations
 - Modern REST-based applications
 
-See [API Comparison](09-API-Comparison.md) for detailed comparison.
+See [API Comparison][(09-API-Comparison.md](Trading-API-vs-Commerce-API-Comparison)) for detailed comparison.
 
 ### Q: How do I handle rate limits?
 **A:** eBay has rate limits per API:
@@ -391,7 +391,7 @@ class ProcessEbayOrder implements ShouldQueue
 
 If your question isn't answered here:
 
-1. **Check the documentation**: Browse the [wiki pages](01-Home.md)
+1. **Check the documentation**: Browse the [wiki pages](Home)
 2. **Search existing issues**: [GitHub Issues](https://github.com/tigusigalpa/ebay-php/issues)
 3. **Ask the community**: Create a new issue with your question
 4. **Check eBay documentation**: [eBay Developer Center](https://developer.ebay.com/)
