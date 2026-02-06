@@ -275,9 +275,9 @@ EBAY_LOG_LEVEL=debug
 
 After obtaining your credentials:
 
-1. [Set up OAuth 2.0 authentication](05-OAuth-2.0-Authentication.md)
-2. [Follow the quick start guide](04-Quick-Start-Guide.md)
-3. [Test with sandbox environment](04-Quick-Start-Guide.md#testing-your-setup)
+1. [Set up OAuth 2.0 authentication](hOAuth-2.0-Authentication)
+2. [Follow the quick start guide](Quick-Start-Guide)
+3. [Test with sandbox environment](Quick-Start-Guide#testing-your-setup)
 
 ## Additional Resources
 
