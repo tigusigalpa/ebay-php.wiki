@@ -485,8 +485,8 @@ foreach ($itemIds as $itemId) {
 
 After mastering Trading API basics:
 
-1. [Learn Commerce API features](08-Commerce-API-Overview.md)
-2. [Compare API approaches](09-API-Comparison.md)
+1. [Learn Commerce API features](Commerce-API-(REST)-Overview)
+2. [Compare API approaches](Trading-API-vs-Commerce-API-Comparison)
 3. [Implement error handling](09-Exception-Handling.md)
 4. [Build real-world applications](30-E-commerce-Platform-Integration.md)
 
