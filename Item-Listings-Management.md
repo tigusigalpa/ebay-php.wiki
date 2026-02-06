@@ -809,7 +809,7 @@ class ListingErrorHandler
 After mastering listing management:
 
 1. [Learn category management](Category-Management)
-2. [Explore inventory synchronization](15-Commerce-Inventory-API.md)
+2. [Explore inventory synchronization](Inventory-Management)
 3. [Implement bulk operations](21-Batch-Operations.md)
 4. [Build listing analytics](25-Monitoring-and-Metrics.md)
 
