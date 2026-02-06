@@ -3,7 +3,7 @@ This guide will get you up and running with the eBay PHP/Laravel SDK in under 10
 ## Prerequisites
 
 - [Completed installation](Installation-and-Setup)
-- [Obtained API credentials](03-API-Credentials-Setup.md)
+- [Obtained API credentials](Getting-eBay-API-Credentials)
 - Basic understanding of PHP or Laravel
 
 ## Step 1: Basic Setup
