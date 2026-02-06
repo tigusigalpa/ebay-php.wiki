@@ -218,14 +218,14 @@ If the service provider doesn't auto-register:
 
 After successful installation:
 
-1. [Get your eBay API credentials](03-API-Credentials-Setup.md)
-2. [Set up OAuth 2.0 authentication](05-OAuth-2.0-Authentication.md)
-3. [Follow the quick start guide](04-Quick-Start-Guide.md)
+1. [Get your eBay API credentials](Getting-eBay-API-Credentials)
+2. [Set up OAuth 2.0 authentication](OAuth-2.0-Authentication)
+3. [Follow the quick start guide](Quick-Start-Guide)
 
 ## Support
 
 If you encounter issues during installation:
 
-- Check the [FAQ](35-FAQ.md)
+- Check the [FAQ](Frequently-Asked-Questions-(FAQ))
 - Review [common errors](36-Common-Error-Scenarios.md)
 - [Open an issue](https://github.com/tigusigalpa/ebay-php/issues)
